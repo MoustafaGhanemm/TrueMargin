@@ -64,9 +64,9 @@ The working implementation and design artifacts were structured around:
 - AI-assisted explanation drafting layered on top of structured evidence
 - deterministic rule-based actions for approval-gated financial workflows
 
-## Why this project matters
+## Design principles
 
-What I like about TrueMargin is that it is not "AI over spreadsheets." The product thesis is that the useful unit is the workflow:
+TrueMargin is organized around workflow execution rather than dashboarding alone. The core unit is the weekly operating and finance loop:
 
 - detect the leak before close
 - explain it
@@ -75,15 +75,8 @@ What I like about TrueMargin is that it is not "AI over spreadsheets." The produ
 - keep humans in the approval loop
 - learn from what was accepted or rejected
 
-That makes it much more operational than a dashboard and much safer than pretending finance actions should be autonomous.
+This keeps the product operationally useful while maintaining clear approval boundaries for finance-related actions.
 
-## Public repo note
+## Repository scope
 
-This public repo is intentionally a case-study style version. It documents the product architecture, workflow design, and system thinking without publishing sensitive partner context or private development history.
-
-## What I would emphasize in interviews
-
-- Designed the system around decision workflows rather than generic analytics.
-- Separated deterministic financial logic from LLM-generated narrative.
-- Treated source traceability and approval boundaries as first-class product requirements.
-- Focused on explainability, auditability, and human-in-the-loop control.
+This repository is a public case-study version of the project. It documents the product architecture, workflow design, and system model without publishing sensitive partner context or internal development history.
